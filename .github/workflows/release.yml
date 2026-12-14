@@ -126,7 +126,7 @@ jobs:
           date: ${{ needs.version.outputs.date }}
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
           targets: aarch64-apple-darwin, x86_64-apple-darwin
@@ -197,7 +197,7 @@ jobs:
           date: ${{ needs.version.outputs.date }}
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
           targets: ${{ matrix.target }}
@@ -267,7 +267,7 @@ jobs:
           nfpm-version: ${{ env.NFPM_VERSION }}
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -406,7 +406,7 @@ jobs:
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
       - name: Start the FreeBSD VM
-        uses: vmactions/freebsd-vm@c46abacb49f09938ca4e1702d15d836285d694cc # v1.5.9
+        uses: vmactions/freebsd-vm@811efaaac0668df8bfb8308c3ec997b5ab50037b # v1.6.0
         with:
           release: "15.1"
           usesh: true
@@ -541,7 +541,7 @@ jobs:
           date: ${{ needs.version.outputs.date }}
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
           targets: wasm32-unknown-unknown
@@ -591,7 +591,7 @@ jobs:
           date: ${{ needs.version.outputs.date }}
       - name: Check out craft-fonts
         uses: ./.github/actions/checkout-craft-fonts
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         with:
           toolchain: stable
           targets: riscv64gc-unknown-linux-gnu
